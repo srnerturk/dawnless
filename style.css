@@ -1,0 +1,68 @@
+@font-face { font-family: "Grenze Gotisch"; src: url(fonts/GrenzeGotisch.ttf); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Figtree"; src: url(fonts/Figtree.ttf); font-weight: 300 900; font-display: swap; }
+
+:root {
+	--night: #08080c;
+	--dusk: #12121b;
+	--gold: #f0c16c;
+	--ember: #c97b2c;
+	--ash: #c9c4ba;
+	--dim: #928d86;
+	--edge: rgba(240, 193, 108, 0.22);
+	color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--night); color: var(--ash); font: 400 1.0625rem/1.65 Figtree, system-ui, sans-serif; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--gold); text-underline-offset: 0.2em; text-decoration-color: var(--edge); }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+h1, h2 { color: var(--gold); font: 600 clamp(2rem, 4.5vw, 3rem)/1.1 "Grenze Gotisch", serif; text-wrap: balance; }
+h3 { color: #e9e3d6; font-size: 1.0625rem; font-weight: 700; }
+p { max-width: 62ch; text-wrap: pretty; }
+
+.top { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; justify-content: flex-end; padding: 1.25rem clamp(1.25rem, 5vw, 4rem); }
+.top a { color: var(--ash); text-decoration: none; }
+.top a:hover { color: var(--gold); }
+.top .home { margin-right: auto; }
+
+/* The picture of the brand: the knight stays under the sun on every width, the name lies on the ground below. */
+.hero { position: relative; }
+.hero .top { position: absolute; inset: 0 0 auto; z-index: 1; }
+.hero .sky { width: 100%; height: clamp(24rem, 44vw, 46rem); object-fit: cover; object-position: 50% 100%;
+	-webkit-mask: linear-gradient(#000 86%, transparent); mask: linear-gradient(#000 86%, transparent); }
+.hero .name { position: relative; margin: -1.5rem auto 0; padding: 0 1.25rem; text-align: center; }
+.hero .name img { width: min(38rem, 100%); margin: 0 auto; }
+.hero p { margin: 1.75rem auto 0; font-size: 1.1875rem; max-width: 46ch; }
+.hero .soon { margin-top: 1rem; color: var(--dim); font-size: 1rem; }
+
+main { padding: 0 clamp(1.25rem, 5vw, 4rem); }
+.part { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center;
+	max-width: 82rem; margin: clamp(4rem, 9vw, 8rem) auto 0; }
+.part:nth-of-type(even) .shot { order: 2; }
+.part:nth-of-type(even) { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+.part h2 { margin-bottom: 1rem; }
+.shot { border: 1px solid var(--edge); }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1.5rem 2.5rem;
+	max-width: 82rem; margin: clamp(4rem, 9vw, 8rem) auto 0; padding: 2rem 0; border-block: 1px solid var(--edge); }
+.facts dt { color: var(--dim); font-size: 0.9375rem; }
+.facts dd { color: #e9e3d6; font-weight: 600; }
+
+.page { max-width: 44rem; margin: clamp(2rem, 6vw, 5rem) auto 0; }
+.page section + section { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--edge); }
+.page h1, .page h2 { margin-bottom: 1.25rem; }
+.page h3 { margin-top: 1.75rem; }
+.page p + p { margin-top: 1rem; }
+.page code { background: var(--dusk); padding: 0.1em 0.4em; font-size: 0.9em; overflow-wrap: anywhere; }
+
+footer { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: clamp(4rem, 9vw, 8rem);
+	padding: 2rem clamp(1.25rem, 5vw, 4rem) 3rem; color: var(--dim); font-size: 0.9375rem; }
+footer span { margin-right: auto; }
+
+@media (max-width: 48rem) {
+	.part, .part:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); }
+	.part:nth-of-type(even) .shot { order: 0; }
+	.hero .name { margin-top: -0.5rem; }
+}
