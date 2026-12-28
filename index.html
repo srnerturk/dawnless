@@ -8,50 +8,103 @@
 <meta name="theme-color" content="#08080c">
 <link rel="icon" href="pictures/icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="pictures/hero.jpg">
 <meta property="og:title" content="Dawnless: Shattered Sun">
 <meta property="og:description" content="A fast action roguelite about a knight who strikes with light. The sun broke into four pieces. Bring back the morning.">
 <meta property="og:image" content="https://srnerturk.github.io/dawnless/pictures/share.jpg">
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="tr" href="tr.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://srnerturk.github.io/dawnless/">
+<link rel="alternate" hreflang="tr" href="https://srnerturk.github.io/dawnless/tr.html">
 </head>
 <body>
-<header class="hero">
-<nav class="top"><a href="tr.html" lang="tr">Türkçe</a><a href="support.html">Support</a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<radialGradient id="gold" gradientUnits="userSpaceOnUse" cx="50" cy="50" r="44"><stop offset="0" stop-color="#fff0be"/><stop offset=".55" stop-color="#f7bd57"/><stop offset="1" stop-color="#d9822b"/></radialGradient>
+<radialGradient id="glass" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#4a3a78"/><stop offset=".6" stop-color="#251c47"/><stop offset="1" stop-color="#120e24"/></radialGradient>
+</defs></svg>
+<nav class="top"><a class="home" href="#top">Dawnless</a><a class="deep" href="#chapters">Chapters</a><a class="deep" href="#weapons">Weapons</a><a class="deep" href="#candle">The Candle Maker</a><a href="support.html">Support</a><a href="tr.html" lang="tr">Türkçe</a></nav>
+<header class="hero" id="top">
 <img class="sky" src="pictures/hero.jpg" width="2560" height="827" alt="A small knight in a red cape stands under a sun broken into four pieces">
+<div class="glow"></div><canvas aria-hidden="true"></canvas>
 <div class="name">
 <h1><img src="pictures/logo.png" width="1100" height="356" alt="Dawnless: Shattered Sun"></h1>
 <p>The sun broke into four pieces, and morning never came again. Take up a blade of light, carve through the hordes and bring back the dawn.</p>
+<button class="button watch" type="button"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z"/></svg>Watch the trailer</button>
 <p class="soon">Coming to Mac and Windows</p>
 </div>
 </header>
 <main>
-<section class="part">
-<img class="shot" src="pictures/kopuk_saray.jpg" width="1600" height="1000" loading="lazy" alt="A ring of violet light sweeps enemies on a bridge of the Broken Palace">
-<div>
-<h2>Light in every blow</h2>
-<p>The light of your blade cuts through whole crowds. Finish your three-blow series, dash away when an enemy glows red, and bring them all down at once when your light is full. As your combo grows, your light changes its colour and reaches wider.</p>
+<section class="story">
+<h2>An old king tried to steal the sun</h2>
+<div class="panels">
+<figure><img src="pictures/sun_breaks.jpg" width="1920" height="1080" loading="lazy" alt="The sun shatters above dark spires"><figcaption>He was afraid to die. But the spell went wrong, and the sun broke into four pieces.</figcaption></figure>
+<figure><img src="pictures/dark_world.jpg" width="1920" height="1080" loading="lazy" alt="A city around a cathedral lies under a black sun"><figcaption>There has been no morning since. Those left in the dark turned into monsters.</figcaption></figure>
+<figure><img src="pictures/one_light.jpg" width="1920" height="1080" loading="lazy" alt="A kneeling knight holds a sword of light"><figcaption>You are a knight who died that night. The light inside you keeps bringing you back.</figcaption></figure>
 </div>
 </section>
-<section class="part">
-<img class="shot" src="pictures/donmus_surlar.jpg" width="1600" height="1000" loading="lazy" alt="A spear of ice and light tears across a snowy rampart">
-<div>
-<h2>No two runs alike</h2>
-<p>Six weapons that play nothing like each other. Three paths, where you freeze your enemies and shatter them, set them ablaze, or let lightning leap from one to the next. 25 items and 28 boons strengthen one another along the way.</p>
-</div>
+<section class="scene">
+<video src="clips/light.mp4" poster="pictures/clip_light.jpg" width="1920" height="804" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="words"><h2>Light in every blow</h2>
+<p>The light of your blade cuts through whole crowds. Finish your three-blow series, dash away when an enemy glows red, and bring them all down at once when your light is full.</p></div>
 </section>
-<section class="part">
-<img class="shot" src="pictures/kor_golemi.jpg" width="1600" height="1000" loading="lazy" alt="The Ember Golem stands inside a burning sun of light">
-<div>
-<h2>Four chapters, four bosses</h2>
-<p>From the Fading Cathedral to the Broken Palace in the sky, every chapter has its own enemies, traps and boss. Five levels of difficulty await the masters.</p>
-</div>
+<div id="chapters">
+<section class="lead">
+<h2>Four chapters, four pieces</h2>
+<p>Every chapter has its own enemies, traps and boss. Beat the boss and take back a piece of the sun.</p>
 </section>
-<section class="part">
-<img class="shot" src="pictures/batik_kutuphane.jpg" width="1600" height="1000" loading="lazy" alt="Blades of light rain on shadows in the Sunken Library">
+<div class="chapters">
+<section class="scene cathedral">
+<video src="clips/cathedral.mp4" poster="pictures/clip_cathedral.jpg" width="1920" height="804" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="words"><svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path class="lit" d="M47 46 L47.5 33 L44 24 L47 8 A42 42 0 0 0 8 47 L22 45 L31 48 Z"/><path class="crack" d="M24 22 L31 31 L29 40 M31 31 L41 34"/><path d="M53 47 L52 34 L56 23 L52 8 A42 42 0 0 1 92 46 L79 49 L67 45 Z"/><path d="M54 53 L66 51 L78 55 L92 52 A42 42 0 0 1 53 92 L56 78 L52 66 Z"/><path d="M46 53 L49 66 L45 79 L48 92 A42 42 0 0 1 8 53 L21 51 L33 55 Z"/></svg><div><small>Chapter 1</small><h3>The Fading Cathedral</h3><p>The king's old guardian, the Ember Golem, still watches over the first piece of the sun.</p></div></div>
+</section>
+<section class="scene ramparts">
+<video src="clips/ramparts.mp4" poster="pictures/clip_ramparts.jpg" width="1920" height="804" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="words"><svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path class="lit" d="M47 46 L47.5 33 L44 24 L47 8 A42 42 0 0 0 8 47 L22 45 L31 48 Z"/><path class="crack" d="M24 22 L31 31 L29 40 M31 31 L41 34"/><path class="lit" d="M53 47 L52 34 L56 23 L52 8 A42 42 0 0 1 92 46 L79 49 L67 45 Z"/><path class="crack" d="M74 20 L68 31 L73 39 M68 31 L59 34"/><path d="M54 53 L66 51 L78 55 L92 52 A42 42 0 0 1 53 92 L56 78 L52 66 Z"/><path d="M46 53 L49 66 L45 79 L48 92 A42 42 0 0 1 8 53 L21 51 L33 55 Z"/></svg><div><small>Chapter 2</small><h3>The Frozen Ramparts</h3><p>The king's soldiers froze on the walls, waiting for a morning that never came. Their Commander has the second piece.</p></div></div>
+</section>
+<section class="scene library">
+<video src="clips/library.mp4" poster="pictures/clip_library.jpg" width="1920" height="804" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="words"><svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path class="lit" d="M47 46 L47.5 33 L44 24 L47 8 A42 42 0 0 0 8 47 L22 45 L31 48 Z"/><path class="crack" d="M24 22 L31 31 L29 40 M31 31 L41 34"/><path class="lit" d="M53 47 L52 34 L56 23 L52 8 A42 42 0 0 1 92 46 L79 49 L67 45 Z"/><path class="crack" d="M74 20 L68 31 L73 39 M68 31 L59 34"/><path class="lit" d="M54 53 L66 51 L78 55 L92 52 A42 42 0 0 1 53 92 L56 78 L52 66 Z"/><path class="crack" d="M78 74 L69 69 L70 61 M69 69 L62 76"/><path d="M46 53 L49 66 L45 79 L48 92 A42 42 0 0 1 8 53 L21 51 L33 55 Z"/></svg><div><small>Chapter 3</small><h3>The Sunken Library</h3><p>The sage who wrote the spell hides the third piece among drowned books.</p></div></div>
+</section>
+<section class="scene palace">
+<video src="clips/palace.mp4" poster="pictures/clip_palace.jpg" width="1920" height="804" muted loop playsinline preload="none" aria-hidden="true"></video>
+<div class="words"><svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path class="lit" d="M47 46 L47.5 33 L44 24 L47 8 A42 42 0 0 0 8 47 L22 45 L31 48 Z"/><path class="crack" d="M24 22 L31 31 L29 40 M31 31 L41 34"/><path class="lit" d="M53 47 L52 34 L56 23 L52 8 A42 42 0 0 1 92 46 L79 49 L67 45 Z"/><path class="crack" d="M74 20 L68 31 L73 39 M68 31 L59 34"/><path class="lit" d="M54 53 L66 51 L78 55 L92 52 A42 42 0 0 1 53 92 L56 78 L52 66 Z"/><path class="crack" d="M78 74 L69 69 L70 61 M69 69 L62 76"/><path class="lit" d="M46 53 L49 66 L45 79 L48 92 A42 42 0 0 1 8 53 L21 51 L33 55 Z"/><path class="crack" d="M24 76 L32 69 L29 61 M32 69 L40 74"/></svg><div><small>Chapter 4</small><h3>The Broken Palace</h3><p>The palace was torn from the ground and hangs in the sky. The last piece is up there. Who holds it, you will see for yourself.</p></div></div>
+</section>
+</div>
+</div>
+<section class="weapons" id="weapons">
+<h2>Six weapons that play nothing like each other</h2>
+<ul>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/dawn.png" width="384" height="384" loading="lazy" alt=""></div><h3>Dawn</h3><p>A wide arc. Mows down the crowd ahead.</p></li>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/spear.png" width="384" height="384" loading="lazy" alt=""></div><h3>Lightspear</h3><p>A long thin line. Line your enemies up.</p></li>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/hammer.png" width="384" height="384" loading="lazy" alt=""></div><h3>Sunhammer</h3><p>Slow and heavy. Strike when surrounded.</p></li>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/daggers.png" width="384" height="384" loading="lazy" alt=""></div><h3>Twin Daggers</h3><p>Short but very fast. Two narrow lights at once.</p></li>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/whip.png" width="384" height="384" loading="lazy" alt=""></div><h3>Lightwhip</h3><p>Long and slender. The tip strikes twice as hard.</p></li>
+<li><div class="window"><svg viewBox="0 0 72 100" aria-hidden="true"><path fill="url(#glass)" stroke="#c08f45" stroke-width="1.6" d="M3 98 V44 C3 24 18 8 36 2 C54 8 69 24 69 44 V98 Z"/><path fill="none" stroke="#e8c27a" stroke-opacity=".28" stroke-width=".6" d="M7 94 V45 C7 28 20 13 36 7 C52 13 65 28 65 45 V94 Z M36 7 V94 M7 45 H65 M7 70 H65 M7 45 L36 7 L65 45"/></svg><img src="pictures/icons/antique_pistol.png" width="384" height="384" loading="lazy" alt=""></div><h3>Antique Pistol</h3><p>Strikes from afar. The sixth shot hits hardest.</p></li>
+</ul>
+</section>
+<section class="paths">
+<div class="lead"><h2>Choose your path</h2>
+<p>No two runs are alike: 25 items and 28 boons strengthen one another along the way.</p></div>
+<ul>
+<li class="ice"><img src="pictures/icons/special_ice.png" width="384" height="384" loading="lazy" alt=""><h3>Ice</h3><p>Freeze your enemies, then shatter them.</p></li>
+<li class="fire"><img src="pictures/icons/special_fire.png" width="384" height="384" loading="lazy" alt=""><h3>Fire</h3><p>Set them ablaze and let them burn.</p></li>
+<li class="spark"><img src="pictures/icons/special_spark.png" width="384" height="384" loading="lazy" alt=""><h3>Lightning</h3><p>Let lightning leap from one enemy to the next.</p></li>
+</ul>
+</section>
+<section class="candle" id="candle">
 <div>
 <h2>Every defeat is a step</h2>
-<p>The wax you gather stays yours even when you fall. Bring it to the Candle Maker for armour and for candles that never burn out. What you wear decides how you fight.</p>
+<p>The wax you gather stays yours even when you fall. Bring it to the Candle Maker for armour and for candles that never burn out.</p>
+<p>There are 18 pieces of armour. What you wear decides how you fight.</p>
+<div class="gear"><img src="pictures/icons/helm_ember.png" width="384" height="384" loading="lazy" alt=""><img src="pictures/icons/mail_frost.png" width="384" height="384" loading="lazy" alt=""><img src="pictures/icons/helm_storm.png" width="384" height="384" loading="lazy" alt=""><img src="pictures/icons/helm_raider.png" width="384" height="384" loading="lazy" alt=""></div>
 </div>
+<img class="shot" src="pictures/mumcu_en.jpg" width="1600" height="1000" loading="lazy" alt="The Candle Maker sits among his burning candles">
+</section>
+<section class="dawn">
+<svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><path class="lit" style="--x:-26;--y:-20" d="M47 46 L47.5 33 L44 24 L47 8 A42 42 0 0 0 8 47 L22 45 L31 48 Z"/><path class="crack" style="--x:-26;--y:-20" d="M24 22 L31 31 L29 40 M31 31 L41 34"/><path class="lit" style="--x:26;--y:-24" d="M53 47 L52 34 L56 23 L52 8 A42 42 0 0 1 92 46 L79 49 L67 45 Z"/><path class="crack" style="--x:26;--y:-24" d="M74 20 L68 31 L73 39 M68 31 L59 34"/><path class="lit" style="--x:24;--y:22" d="M54 53 L66 51 L78 55 L92 52 A42 42 0 0 1 53 92 L56 78 L52 66 Z"/><path class="crack" style="--x:24;--y:22" d="M78 74 L69 69 L70 61 M69 69 L62 76"/><path class="lit" style="--x:-24;--y:26" d="M46 53 L49 66 L45 79 L48 92 A42 42 0 0 1 8 53 L21 51 L33 55 Z"/><path class="crack" style="--x:-24;--y:26" d="M24 76 L32 69 L29 61 M32 69 L40 74"/><path class="ray" transform="rotate(0 50 50)" d="M50 -18 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(30 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(60 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(90 50 50)" d="M50 -18 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(120 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(150 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(180 50 50)" d="M50 -18 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(210 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(240 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(270 50 50)" d="M50 -18 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(300 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/><path class="ray" transform="rotate(330 50 50)" d="M50 -11 L52.2 -3 L50 3 L47.8 -3 Z"/></svg>
+<h2>Bring back the morning</h2>
+<p>Coming to Mac and Windows</p>
+<button class="button watch" type="button"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z"/></svg>Watch the trailer</button>
+<svg class="town" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#0b070b" d="M0 300 V215 L0 224 L34 205 L67 224 L67 207 L102 199 L136 207 L136 225 L164 216 L193 225 L193 233 L212 214 L231 233 L231 225 L260 205 L289 225 L289 234 L320 208 L351 234 L351 240 L372 226 L394 240 L394 223 L421 210 L448 223 L448 230 L474 220 L500 230 L500 201 L518 179 L536 201 L536 232 L554 224 L572 232 L572 227 L586 213 L600 227 L600 230 L619 213 L638 230 L638 228 L662 203 L686 228 L686 227 L720 214 L754 227 L754 216 L774 199 L794 216 L794 217 L808 196 L823 217 L823 231 L842 215 L861 231 L861 219 L877 202 L893 219 L893 203 L926 195 L959 203 L959 197 L992 179 L1025 197 L1025 221 L1041 202 L1057 221 L1057 210 L1080 192 L1104 210 L1104 210 L1124 187 L1143 210 L1143 237 L1162 221 L1182 237 L1182 218 L1196 198 L1211 218 L1211 205 L1226 184 L1240 205 L1240 216 L1266 190 L1291 216 L1291 212 L1305 203 L1319 212 L1319 201 L1338 187 L1358 201 L1358 225 L1376 203 L1393 225 L1393 208 L1418 189 L1443 208 L1443 224 L1474 202 L1504 224 L1504 203 L1521 184 L1538 203 L1538 238 L1561 217 L1584 238 L1584 227 L1600 209 L1617 227 L1600 300 Z M213 300 V196 L230 110 L247 196 V300 Z M250 300 V218 L262 150 L274 218 V300 Z M680 300 V152 L700 30 L720 152 V300 Z M764 300 V187 L790 95 L816 187 V300 Z M860 300 V152 L880 30 L900 152 V300 Z M727 300 V206 L740 130 L753 206 V300 Z M825 300 V206 L838 130 L851 206 V300 Z M1274 300 V182 L1290 85 L1306 182 V300 Z M1313 300 V212 L1335 140 L1357 212 V300 Z M66 300 V218 L80 150 L94 218 V300 Z M1485 300 V204 L1500 125 L1515 204 V300 Z "/></svg>
 </section>
 <dl class="facts">
 <div><dt>A run</dt><dd>About ten minutes</dd></div>
@@ -61,5 +114,7 @@
 </dl>
 </main>
 <footer><span>Dawnless: Shattered Sun</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a></footer>
+<dialog aria-label="Trailer"><button type="button">Close</button><video src="clips/trailer_en.mp4" width="1920" height="1080" controls playsinline preload="none"></video></dialog>
+<script src="page.js"></script>
 </body>
 </html>
